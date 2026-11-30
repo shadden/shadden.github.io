@@ -9,10 +9,16 @@ order: 3
 <br>
 <sub><sup>Student authors shown in *italics*</sup></sub>
 
-Refereed
---------
+Refereed / Submitted
+--------------------
 
 **2026**
+
+- [Insights into planetary formation pathways from the resonantstate databases. II. Testing models against observed architectures](https://arxiv.org/abs/2611.37822)
+<br> Leleu, A., Goldberg, M., Marques, S., et al. inluding **Hadden, S.**, submitted
+
+- [Insights into planetary formation pathways from the resonantstate databases. I. The resonant state of observed systems](https://arxiv.org/abs/2611.37819)
+<br> Leleu, A., Eyholzer, Y., Marques, S., **Hadden, S.**, et al., submitted
 
 - [The Persistent Missing Mass Problem in Planet Formation](https://ui.adsabs.harvard.edu/abs/2026ApJ..1005L..18L/abstract)
 <br> Lee, E.J., DeRocco, W., **Hadden , S.**, Gaudi, B. S., ApJL, 1005, L18
