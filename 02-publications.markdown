@@ -14,6 +14,9 @@ Refereed / Submitted
 
 **2026**
 
+- [A machine learning model to predict proper orbital elements for main-belt asteroid family classification](https://arxiv.org/abs/2611.40499)
+<br>Shen, Y., Dey, K., **Hadden, S.**, Volk, K., and Tamayo, D., submitted.
+
 - [Insights into planetary formation pathways from the resonantstate databases. II. Testing models against observed architectures](https://arxiv.org/abs/2611.37822)
 <br> Leleu, A., Goldberg, M., Marques, S., et al. inluding **Hadden, S.**, submitted
 
